@@ -1,6 +1,36 @@
 {
   "actorSpecification": 1,
-  "fields": {},
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "domain": { "type": "string" },
+      "finalUrl": { "type": "string" },
+      "httpStatus": { "type": "integer" },
+      "geoScore": { "type": "integer" },
+      "grade": { "type": "string" },
+      "hasLlmsTxt": { "type": "boolean" },
+      "llmsTxtUrl": { "type": ["string", "null"] },
+      "llmsTxtLinks": { "type": "integer" },
+      "llmsTxtTokens": { "type": "integer" },
+      "hasLlmsFullTxt": { "type": "boolean" },
+      "robotsTxtFound": { "type": "boolean" },
+      "aiBotsAllowedCount": { "type": "integer" },
+      "aiBotsPartialCount": { "type": "integer" },
+      "aiBotsBlockedCount": { "type": "integer" },
+      "botPolicies": { "type": "object" },
+      "sitemapFound": { "type": "boolean" },
+      "schemaTypes": { "type": "array", "items": { "type": "string" } },
+      "wordCount": { "type": "integer" },
+      "estimatedTokens": { "type": "integer" },
+      "ssrReady": { "type": "boolean" },
+      "hasNoIndex": { "type": "boolean" },
+      "hasNoAi": { "type": "boolean" },
+      "strengths": { "type": "array", "items": { "type": "string" } },
+      "recommendations": { "type": "array", "items": { "type": "string" } },
+      "status": { "type": "string" }
+    }
+  },
   "views": {
     "overview": {
       "title": "GEO & AI Search Audit Overview",
@@ -16,14 +46,14 @@
           "schemaTypes",
           "wordCount",
           "ssrReady",
-          "status"
+          "recommendations"
         ]
       },
       "display": {
         "component": "table",
         "properties": {
           "domain": { "label": "Domain", "format": "text" },
-          "geoScore": { "label": "GEO Score", "format": "number" },
+          "geoScore": { "label": "GEO Score (0-100)", "format": "number" },
           "grade": { "label": "Grade", "format": "text" },
           "hasLlmsTxt": { "label": "llms.txt", "format": "boolean" },
           "hasLlmsFullTxt": { "label": "llms-full.txt", "format": "boolean" },
@@ -32,7 +62,7 @@
           "schemaTypes": { "label": "Schema.org Types", "format": "array" },
           "wordCount": { "label": "Clean Words", "format": "number" },
           "ssrReady": { "label": "SSR Ready", "format": "boolean" },
-          "status": { "label": "Status", "format": "text" }
+          "recommendations": { "label": "Recommendations", "format": "array" }
         }
       }
     }
