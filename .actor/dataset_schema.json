@@ -1,0 +1,40 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "GEO & AI Search Audit Overview",
+      "transformation": {
+        "fields": [
+          "domain",
+          "geoScore",
+          "grade",
+          "hasLlmsTxt",
+          "hasLlmsFullTxt",
+          "aiBotsAllowedCount",
+          "aiBotsBlockedCount",
+          "schemaTypes",
+          "wordCount",
+          "ssrReady",
+          "status"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "domain": { "label": "Domain", "format": "text" },
+          "geoScore": { "label": "GEO Score", "format": "number" },
+          "grade": { "label": "Grade", "format": "text" },
+          "hasLlmsTxt": { "label": "llms.txt", "format": "boolean" },
+          "hasLlmsFullTxt": { "label": "llms-full.txt", "format": "boolean" },
+          "aiBotsAllowedCount": { "label": "AI Bots Allowed", "format": "number" },
+          "aiBotsBlockedCount": { "label": "AI Bots Blocked", "format": "number" },
+          "schemaTypes": { "label": "Schema.org Types", "format": "array" },
+          "wordCount": { "label": "Clean Words", "format": "number" },
+          "ssrReady": { "label": "SSR Ready", "format": "boolean" },
+          "status": { "label": "Status", "format": "text" }
+        }
+      }
+    }
+  }
+}

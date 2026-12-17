@@ -1,0 +1,28 @@
+{
+  "name": "apify-ai-geo-llms-auditor",
+  "version": "1.0.0",
+  "description": "Audit any website for AI Search & Generative Engine Optimization (GEO) readiness: llms.txt, AI crawler robots.txt rules (GPTBot, ClaudeBot, PerplexityBot), JSON-LD Schema.org, SSR content ratio, and 0-100 score.",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "cli": "node src/cli.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "apify": "^3.4.0"
+  },
+  "keywords": [
+    "apify-actor",
+    "geo",
+    "ai-seo",
+    "llms-txt",
+    "robots-txt",
+    "gptbot",
+    "claudebot",
+    "schema-org",
+    "mcp"
+  ],
+  "author": "tranviet28",
+  "license": "MIT"
+}

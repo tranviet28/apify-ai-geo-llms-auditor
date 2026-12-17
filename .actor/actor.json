@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "ai-geo-llms-readiness-auditor",
+  "title": "AI Search / GEO & llms.txt Readiness Auditor",
+  "description": "Audit websites for AI search visibility (ChatGPT, Claude, Perplexity, Google AI): checks llms.txt & llms-full.txt, AI crawler robots.txt permissions, Schema.org JSON-LD entities, SSR token density, and computes a 0-100 GEO score.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

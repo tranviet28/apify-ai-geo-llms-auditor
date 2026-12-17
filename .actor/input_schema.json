@@ -1,0 +1,54 @@
+{
+  "title": "AI Search / GEO & llms.txt Readiness Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "domains": {
+      "title": "Websites / Domains to Audit",
+      "type": "array",
+      "description": "List of domains or full URLs to audit for AI Search / GEO readiness (e.g. apify.com, stripe.com, anthropic.com).",
+      "editor": "stringList",
+      "default": [
+        "apify.com",
+        "stripe.com",
+        "anthropic.com"
+      ],
+      "prefill": [
+        "apify.com",
+        "stripe.com",
+        "anthropic.com"
+      ]
+    },
+    "checkLlmsFull": {
+      "title": "Check /llms-full.txt",
+      "type": "boolean",
+      "description": "Also probe /llms-full.txt in addition to /llms.txt.",
+      "default": true
+    },
+    "checkSitemap": {
+      "title": "Verify XML Sitemap",
+      "type": "boolean",
+      "description": "Check robots.txt sitemap references or /sitemap.xml reachability.",
+      "default": true
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrency",
+      "type": "integer",
+      "description": "Maximum domains audited concurrently (1-10).",
+      "minimum": 1,
+      "maximum": 10,
+      "default": 5
+    },
+    "requestTimeoutMs": {
+      "title": "Request Timeout (ms)",
+      "type": "integer",
+      "description": "Per-HTTP request timeout in milliseconds.",
+      "minimum": 3000,
+      "maximum": 30000,
+      "default": 12000
+    }
+  },
+  "required": [
+    "domains"
+  ]
+}
